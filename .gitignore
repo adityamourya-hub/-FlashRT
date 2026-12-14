@@ -1,0 +1,7 @@
+build/
+build-cuda/
+*.csv
+!results/cpu-reference.csv
+!results/dsp-cpu-reference.csv
+*.ncu-rep
+*.nsys-rep

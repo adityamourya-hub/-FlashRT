@@ -1,0 +1,8 @@
+metric,value
+channels,1024
+samples_per_channel,32
+iterations,2000
+cpu_dsp_p50_us,223.254
+cpu_dsp_p99_us,535.449
+cpu_dsp_p99.9_us,1723.51
+events,254

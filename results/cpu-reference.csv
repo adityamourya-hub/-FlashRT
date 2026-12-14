@@ -1,0 +1,11 @@
+metric,value
+frames,100000
+cpu_projection_p50_us,0.181
+cpu_projection_p99_us,0.261
+cpu_projection_p99.99_us,82.824
+adaptive_mse,0.0400159
+static_mse,1.81984
+fifo_sim_p99.99_us,15350
+fifo_sim_miss_ratio,0.18779
+edf_sim_p99.99_us,15350
+edf_sim_miss_ratio,0.05295
